@@ -7,7 +7,7 @@
     "body-parser": "^1.20.9",
     "dotenv": "^16.0.3",
     "express": "^4.22.3",
-    "mongoose": "^9.11.4",
+    "mongoose": "^9.12.2",
     "redis": "^5.12.1"
   },
   "devDependencies": {
